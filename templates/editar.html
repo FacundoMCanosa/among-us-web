@@ -1,0 +1,49 @@
+<!-- templates/editar.html -->
+{% extends 'layout.html' %}
+
+{% block content %}
+    <h1>Editando Partida: {{ partida.codigo_sala }}</h1>
+    <form method="post" class="card card-body bg-secondary text-white">
+        <div class="mb-3">
+            <label for="codigo_sala" class="form-label">Código de Sala</label>
+            <input type="text" name="codigo_sala" id="codigo_sala" class="form-control" value="{{ partida.codigo_sala }}" readonly>
+        </div>
+        <div class="mb-3">
+            <label for="nombre_host" class="form-label">Nombre del Host</label>
+            <input type="text" name="nombre_host" id="nombre_host" class="form-control" value="{{ partida.nombre_host }}" required>
+        </div>
+        <div class="mb-3">
+            <label for="reglas" class="form-label">Reglas de la Partida</label>
+            <textarea name="reglas" id="reglas" class="form-control">{{ partida.reglas }}</textarea>
+        </div>
+        <div class="row">
+            <div class="col-md-6 mb-3">
+                <label for="jugadores_actuales" class="form-label">Jugadores Actuales</label>
+                <input type="number" name="jugadores_actuales" id="jugadores_actuales" class="form-control" value="{{ partida.jugadores_actuales }}" required min="0">
+            </div>
+            <div class="col-md-6 mb-3">
+                <label for="max_jugadores" class="form-label">Máximo de Jugadores</label>
+                <input type="number" name="max_jugadores" id="max_jugadores" class="form-control" value="{{ partida.max_jugadores }}" required>
+            </div>
+        </div>
+         <div class="row">
+            <div class="col-md-6 mb-3">
+                <label for="modo_juego" class="form-label">Modo de Juego</label>
+                <input type="text" name="modo_juego" id="modo_juego" class="form-control" value="{{ partida.modo_juego }}">
+            </div>
+            <div class="col-md-6 mb-3">
+                <label for="region" class="form-label">Región</label>
+                <input type="text" name="region" id="region" class="form-control" value="{{ partida.region }}">
+            </div>
+        </div>
+        <div class="mb-3">
+            <label for="estado" class="form-label">Estado de la Partida</label>
+            <select name="estado" id="estado" class="form-select" required>
+                <option value="En Lobby" {% if partida.estado == 'En Lobby' %}selected{% endif %}>En Lobby</option>
+                <option value="En Curso" {% if partida.estado == 'En Curso' %}selected{% endif %}>En Curso</option>
+                <option value="Finalizando" {% if partida.estado == 'Finalizando' %}selected{% endif %}>Finalizando</option>
+            </select>
+        </div>
+        <button type="submit" class="btn btn-primary">Actualizar Partida</button>
+    </form>
+{% endblock %}

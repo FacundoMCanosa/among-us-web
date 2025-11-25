@@ -1,0 +1,66 @@
+/* --- Estilos Generales con Temática Among Us --- */
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap');
+
+body {
+    background-color: #1a2533; /* Fondo oscuro del espacio */
+    color: #f0f0f0; /* Texto claro para contraste */
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+}
+
+/* --- Barra de Navegación --- */
+nav {
+    background-color: #0d1218; /* Un fondo aún más oscuro para la barra */
+    padding: 1rem;
+    border-bottom: 3px solid #e74c3c; /* Borde rojo "impostor" */
+}
+
+nav ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+}
+
+nav ul li {
+    margin: 0 20px;
+}
+
+nav ul li a {
+    color: #f0f0f0;
+    text-decoration: none;
+    font-weight: bold;
+    font-family: 'Orbitron', sans-serif; /* Fuente temática para la navegación */
+    font-size: 1.1em;
+    transition: color 0.3s ease, text-shadow 0.3s ease;
+}
+
+nav ul li a:hover {
+    color: #ffcc00; /* Amarillo brillante al pasar el ratón */
+    text-shadow: 0 0 8px #ffcc00;
+}
+
+/* --- Contenido Principal --- */
+main {
+    padding: 20px;
+    max-width: 900px;
+    margin: 20px auto;
+}
+
+h1, h2, h3 {
+    font-family: 'Orbitron', sans-serif;
+}
+
+/* --- Footer --- */
+footer {
+    background-color: #0d1218;
+    color: #a0a0a0; /* Un gris más sutil para el texto del footer */
+    text-align: center;
+    padding: 1.5rem;
+    margin-top: 20px;
+    border-top: 3px solid #3498db; /* Borde azul "tripulante" */
+    width: 100%;
+}

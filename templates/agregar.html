@@ -1,0 +1,49 @@
+<!-- templates/agregar.html -->
+{% extends 'layout.html' %}
+
+{% block content %}
+    <h1>Crear Nueva Partida</h1>
+    <form method="post" class="card card-body bg-secondary text-white">
+        <div class="mb-3">
+            <label for="codigo_sala" class="form-label">Código de Sala (6 letras)</label>
+            <input type="text" name="codigo_sala" id="codigo_sala" class="form-control" maxlength="6" required style="text-transform:uppercase">
+        </div>
+        <div class="mb-3">
+            <label for="nombre_host" class="form-label">Nombre del Host</label>
+            <input type="text" name="nombre_host" id="nombre_host" class="form-control" required>
+        </div>
+        <div class="mb-3">
+            <label for="reglas" class="form-label">Reglas de la Partida</label>
+            <textarea name="reglas" id="reglas" class="form-control" placeholder="Ej: Mapa: The Skeld, 2 Impostores, Tareas Visuales: ON"></textarea>
+        </div>
+        <div class="row">
+            <div class="col-md-6 mb-3">
+                <label for="jugadores_actuales" class="form-label">Jugadores Actuales</label>
+                <input type="number" name="jugadores_actuales" id="jugadores_actuales" class="form-control" required min="1">
+            </div>
+            <div class="col-md-6 mb-3">
+                <label for="max_jugadores" class="form-label">Máximo de Jugadores</label>
+                <input type="number" name="max_jugadores" id="max_jugadores" class="form-control" required value="10">
+            </div>
+        </div>
+        <div class="row">
+            <div class="col-md-6 mb-3">
+                <label for="modo_juego" class="form-label">Modo de Juego</label>
+                <input type="text" name="modo_juego" id="modo_juego" class="form-control" placeholder="Ej: Clásico, Hide and Seek">
+            </div>
+            <div class="col-md-6 mb-3">
+                <label for="region" class="form-label">Región</label>
+                <input type="text" name="region" id="region" class="form-control" placeholder="Ej: Norteamérica, Europa">
+            </div>
+        </div>
+        <div class="mb-3">
+            <label for="estado" class="form-label">Estado de la Partida</label>
+            <select name="estado" id="estado" class="form-select" required>
+                <option value="En Lobby">En Lobby</option>
+                <option value="En Curso">En Curso</option>
+                <option value="Finalizando">Finalizando</option>
+            </select>
+        </div>
+        <button type="submit" class="btn btn-success">Crear Partida</button>
+    </form>
+{% endblock %}

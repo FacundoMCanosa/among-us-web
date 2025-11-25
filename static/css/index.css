@@ -1,0 +1,91 @@
+/* Estilos específicos para index.html - Temática Among Us */
+
+/* --- Título principal centrado --- */
+header {
+    text-align: center;
+}
+
+header h1 {
+    font-family: 'Orbitron', sans-serif;
+    color: #ffcc00;
+    font-size: 3.5em;
+    text-shadow: 2px 2px 4px #000000;
+}
+
+/* --- Estilos de las secciones --- */
+main section {
+    background-color: #2c3e50;
+    border: 2px solid #5d6d7e;
+    border-radius: 10px;
+    padding: 25px;
+    margin-bottom: 25px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.5);
+}
+
+main h2 {
+    color: #e74c3c;
+    border-bottom: 2px solid #e74c3c;
+    padding-bottom: 10px;
+    font-family: 'Orbitron', sans-serif;
+    text-align: center;
+}
+
+main h1 {
+    text-align: center;
+}
+
+main p {
+    line-height: 1.6;
+    font-size: 1.1em;
+    text-align: left;
+}
+
+/* --- Estilo para centrar la imagen --- */
+main section img {
+    border: 3px solid #3498db;
+    box-shadow: 0 0 15px #3498db;
+    display: block;
+    margin: 20px auto;
+    max-width: 50%;
+}
+
+/* Centrado del video de YouTube */
+section:has(iframe) {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+main iframe {
+    border-radius: 10px;
+    border: 3px solid #5d6d7e;
+    max-width: 100%;
+    margin-top: 20px;
+}
+
+/* --- Estilos de la tabla --- */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 25px auto;
+    text-align: left;
+}
+
+th, td {
+    border: 1px solid #ddd;
+    padding: 12px;
+}
+
+th {
+    background-color: #e74c3c;
+    color: #ffffff;
+    font-family: 'Orbitron', sans-serif;
+}
+
+tr:nth-child(even) {
+    background-color: #34495e;
+}
+
+tr:hover {
+    background-color: #4a627a;
+}

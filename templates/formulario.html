@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inscripción a la Tripulación de Among Us</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/estilo_general.css') }}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/formulario.css') }}">
+</head>
+<body>
+
+ <nav>
+    <ul>
+        <li><a href="{{ url_for('home') }}">Inicio</a></li>
+        <li><a href="{{ url_for('formulario') }}">Contacto</a></li>
+        <li><a href="{{ url_for('roles') }}">Roles</a></li>
+        <li><a href="{{ url_for('listar_partidas') }}">Partidas</a></li>
+    </ul>
+</nav>
+
+<h1>¡Únete a la Tripulación (o al Impostor)!</h1>
+<p>Completa el formulario para unirte a nuestra nave. ¡Cuidado con los impostores!</p>
+    
+<form action="https://formspree.io/f/mjkepkaz" method="POST">
+    
+    <p>
+        <label for="nombreTripulante">Nombre del Tripulante:</label><br>
+        <input type="text" id="nombreTripulante" name="nombreTripulante" placeholder="Ej: Capitán Rojo" required pattern="[A-Za-zñÑáéíóúÁÉÍÓÚ\s]+" title="Solo letras y espacios">
+    </p>
+
+    <p>
+        <label for="apellidoIdentificacion">Apellido/Identificación:</label><br>
+        <input type="text" id="apellidoIdentificacion" name="apellidoIdentificacion" placeholder="Ej: Escotilla" required pattern="[A-Za-zñÑáéíóúÁÉÍÓÚ\s]+" title="Solo letras y espacios">
+    </p>
+
+    <p>
+        <label for="direccionSector">Dirección del Sector de Origen:</label><br>
+        <input type="text" id="direccionSector" name="direccionSector" placeholder="Ej: Sector Skeld, Zona Cafetería" required>
+    </p>
+
+    <p>
+        <label for="correoComunicaciones">Correo Electrónico para Comunicaciones:</label><br>
+        <input type="email" id="correoComunicaciones" name="correoComunicaciones" placeholder="Ej: mi_correo@amongus.com" required>
+    </p>
+
+    <p>
+        <label for="telefonoEmergencia">Teléfono de Emergencia:</label><br>
+        <input type="tel" id="telefonoEmergencia" name="telefonoEmergencia" placeholder="Ej: +XX XXXXXXXXXX" pattern="[0-9]{9,15}" title="Introduce un número de teléfono válido (9-15 dígitos numéricos)" required>
+    </p>
+
+    <p>
+        <label for="personajeFavorito">Elige tu Personaje Preferido:</label><br>
+        <select id="personajeFavorito" name="personajeFavorito" required>
+            <option value="">-- Selecciona un color/rol --</option>
+            <option value="rojo">Rojo (El Líder)</option>
+            <option value="azul">Azul (El Ingeniero)</option>
+            <option value="verde">Verde (El Pacifista)</option>
+            <option value="amarillo">Amarillo (El Despistado)</option>
+            <option value="negro">Negro (El Misterioso)</option>
+            <option value="blanco">Blanco (El Observador)</option>
+            <option value="rosa">Rosa (El Amigable)</option>
+            <option value="naranja">Naranja (El Aventurero)</option>
+            <option value="morado">Morado (El Hacker)</option>
+            <option value="cian">Cian (El Curioso)</option>
+            <option value="marron">Marrón (El Soportista)</option>
+            <option value="lima">Lima (El Entusiasta)</option>
+            <option value="impostor">Impostor (¡Shhh...)</option>
+        </select>
+    </p>
+
+    <p>
+        <label for="mensajePersonal">Mensaje Personal para la Tripulación:</label><br>
+        <textarea id="mensajePersonal" name="mensajePersonal" rows="5" placeholder="¿Qué tareas harás? ¿Cómo contribuirás a la nave? ¿O tienes un secreto que guardar?" required></textarea>
+    </p>
+
+    <p>
+        <button type="submit">Enviar Solicitud de Viaje</button>
+        <button type="reset">Limpiar Manchas de Sangre (Formulario)</button>
+    </p>
+</form>
+<footer>
+    <p>&copy; 2025 TOLEDO - MAMANI - SEJAS. 
+        EES N°23 ITINERARIO INFORMATICA.</p>
+</footer>
+</body>
+</html>

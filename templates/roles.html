@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Among Us Roles</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/estilo_general.css') }}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/roles.css') }}">
+</head>
+<body>
+
+ <nav>
+    <ul>
+        <li><a href="{{ url_for('home') }}">Inicio</a></li>
+        <li><a href="{{ url_for('formulario') }}">Contacto</a></li>
+        <li><a href="{{ url_for('roles') }}">Roles</a></li>
+        <li><a href="{{ url_for('listar_partidas') }}">Partidas</a></li>
+    </ul>
+</nav>
+
+<header>
+    <h1>Roles de Among Us</h1>
+    <p>Descubre los roles más importantes del juego.</p>
+</header>
+
+<main>
+    <section>
+        <h2>Nuestros Roles Destacados</h2>
+        <div id="roles-grid">
+            <article class="card">
+                <h3>Tripulante</h3>
+                <img src="{{ url_for('static', filename='imagenes/tripulante.webp') }}" alt="Imagen de un Tripulante de Among Us">
+                <p>El Tripulante es el rol principal. Su objetivo es completar tareas y descubrir a los Impostores. ¡Mantente a salvo y colabora!</p>
+            </article>
+
+            <article class="card">
+                <h3>Impostor</h3>
+                <img src="{{ url_for('static', filename='imagenes/impostor.jpg') }}" alt="Imagen de un Impostor de Among Us">
+                <p>El Impostor tiene la misión de sabotear la nave y eliminar a los Tripulantes sin ser descubierto. ¡Sé astuto y sigiloso!</p>
+            </article>
+
+            <article class="card">
+                <h3>Científico</h3>
+                <img src="{{ url_for('static', filename='imagenes/cientifico.webp') }}" alt="Imagen de un Científico de Among Us">
+                <p>El Científico puede acceder a los signos vitales de los compañeros para ver quién ha sido eliminado. Un rol clave para la investigación.</p>
+            </article>
+
+            <article class="card">
+                <h3>Ángel Guardián</h3>
+                <img src="{{ url_for('static', filename='imagenes/angel_guardian.png') }}" alt="Imagen de un Ángel Guardián de Among Us">
+                <p>Después de ser eliminado, el Ángel Guardián puede proteger a los Tripulantes vivos, ofreciendo una última ayuda desde el más allá.</p>
+            </article>
+        </div>
+    </section>
+</main>
+
+<footer>
+    <p>&copy; 2025 TOLEDO - MAMANI - SEJAS. 
+        EES N°23 ITINERARIO INFORMATICA.</p>
+</footer>
+    
+</body>
+</html>

@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Among Us</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/estilo_general.css') }}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/index.css') }}">
+</head>
+<body>
+
+<nav>
+    <ul>
+        <li><a href="{{ url_for('home') }}">Inicio</a></li>
+        <li><a href="{{ url_for('formulario') }}">Contacto</a></li>
+        <li><a href="{{ url_for('roles') }}">Roles</a></li>
+        <li><a href="{{ url_for('listar_partidas') }}">Partidas</a></li>
+    </ul>
+</nav>
+
+<header>
+    <h1>Among Us</h1>
+</header>
+
+<main>
+    <section>
+        <h2>Sobre El Juego</h2>
+        <p>Among Us es un popular videojuego multijugador en línea de deducción social desarrollado y publicado por el estudio estadounidense Innersloth. Lanzado originalmente en 2018, el juego experimentó un crecimiento masivo de popularidad en 2020, en parte gracias a su capacidad para conectar a las personas durante la pandemia de COVID-19. Inspirado en el clásico juego de fiesta "Mafia" y la película de terror de ciencia ficción "The Thing", "Among Us" se desarrolla en un entorno de temática espacial donde los jugadores asumen uno de dos roles: Tripulante o Impostor. El objetivo del juego varía drásticamente según el rol asignado a cada jugador al comienzo de la partida, que puede tener de cuatro a quince participantes.</p>
+    </section>
+
+    <section>
+        <h2>¿Como se juega?</h2>
+        <p>El rol de los Tripulantes: La mayoría de los jugadores son Tripulantes. Su misión principal es completar una serie de tareas de mantenimiento repartidas por el mapa. Los Tripulantes ganan la partida si todos completan sus tareas o si logran identificar y expulsar a todos los Impostores. El rol de los Impostores: En secreto, a uno o más jugadores se les asigna el papel de Impostor. Su objetivo es eliminar a los Tripulantes sin ser descubiertos. Los Impostores no pueden realizar tareas reales, pero pueden fingir que las hacen. Cuentan con habilidades especiales como sabotear, usar conductos de ventilación y eliminar.</p>
+    </section>
+
+    <section>
+        <img src="{{ url_for('static', filename='imagenes/among us.webp') }}" alt="Personaje del juego Among Us">
+    </section>
+
+    <section>
+        <h2>Video de YouTube</h2>
+        <iframe width="560" height="315" src="https://www.youtube.com/embed/XwfG9FdhAc0?si=l4lOMICYMxCJ0Zxc" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    </section>
+    
+    <section>
+        <h2>Nuestra información sobre Among Us</h2>
+        <p>A continuación, una tabla con algunos de los informes más populares del juego.</p>
+        <table>
+            <thead>
+                <tr>
+                    <th>Juego</th>
+                    <th>Color</th>
+                    <th>Rol</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Among Us</td>
+                    <td>rosa</td>
+                    <td>Impostor</td>
+                </tr>
+                <tr>
+                    <td>Among Us</td>
+                    <td>verde</td>
+                    <td>tripulante</td>
+                </tr>
+                <tr>
+                    <td>Among Us</td>
+                    <td>rojo</td>
+                    <td>tripulante</td>
+                </tr>
+                <tr>
+                    <td>Among Us</td>
+                    <td>negro</td>
+                    <td>tripulante</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+</main>
+   
+<footer>
+    <p>&copy; 2025 TOLEDO - MAMANI - SEJAS. 
+        EES N°23 ITINERARIO INFORMATICA.</p>
+</footer>
+
+</body>
+</html>

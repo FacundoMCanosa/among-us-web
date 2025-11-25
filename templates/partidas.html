@@ -1,0 +1,50 @@
+<!-- templates/index.html -->
+{% extends 'layout.html' %}
+
+{% block content %}
+    <div class="d-flex justify-content-between align-items-center mb-3">
+        <h1>Panel de Administración de Partidas</h1>
+        <a href="{{ url_for('agregar') }}" class="btn btn-success">Crear Nueva Partida</a>
+    </div>
+    <div class="table-responsive">
+        <table class="table table-dark table-striped table-hover">
+            <thead>
+                <tr>
+                    <th>Código de Sala</th>
+                    <th>Host de la Partida</th>
+                    <th>Reglas</th>
+                    <th>Jugadores</th>
+                    <th>Modo de Juego</th>
+                    <th>Región</th>
+                    <th>Estado</th>
+                    <th>Acciones</th>
+                </tr>
+            </thead>
+            <tbody>
+                {% for partida in partidas %}
+                <tr>
+                    <td><strong>{{ partida.codigo_sala }}</strong></td>
+                    <td>{{ partida.nombre_host }}</td>
+                    <td>{{ partida.reglas }}</td>
+                    <td>{{ partida.jugadores_actuales }} / {{ partida.max_jugadores }}</td>
+                    <td>{{ partida.modo_juego }}</td>
+                    <td>{{ partida.region }}</td>
+                    <td>
+                        <span class="badge 
+                            {% if partida.estado == 'En Lobby' %}bg-success
+                            {% elif partida.estado == 'En Curso' %}bg-warning text-dark
+                            {% else %}bg-danger
+                            {% endif %}">
+                            {{ partida.estado }}
+                        </span>
+                    </td>
+                    <td>
+                        <a href="{{ url_for('editar', codigo_sala=partida.codigo_sala) }}" class="btn btn-primary btn-sm">Editar</a>
+                        <a href="{{ url_for('eliminar', codigo_sala=partida.codigo_sala) }}" class="btn btn-danger btn-sm" onclick="return confirm('¿Estás seguro de que deseas eliminar esta partida?');">Eliminar</a>
+                    </td>
+                </tr>
+                {% endfor %}
+            </tbody>
+        </table>
+    </div>
+{% endblock %}

@@ -1,0 +1,92 @@
+/* --- Estilos de Formulario - Temática Among Us --- */
+
+/* Centrado del título y párrafo principal */
+body > h1, body > p {
+    text-align: center;
+}
+
+body > h1 {
+    font-family: 'Orbitron', sans-serif;
+    color: #ffcc00;
+    font-size: 2.5em;
+    text-shadow: 2px 2px 4px #000000;
+}
+
+/* Estilo del contenedor del formulario */
+form {
+    max-width: 700px;
+    margin: 20px auto;
+    padding: 30px;
+    background-color: #2c3e50;
+    border: 2px solid #e74c3c;
+    border-radius: 10px;
+    box-shadow: 0 0 20px rgba(231, 76, 60, 0.5);
+}
+
+/* Etiquetas de los campos */
+label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+    color: #ffcc00;
+    font-family: 'Orbitron', sans-serif;
+    font-size: 1.1em;
+}
+
+/* Campos de entrada, selectores y área de texto */
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+select,
+textarea {
+    width: 100%;
+    padding: 12px;
+    border: 2px solid #5d6d7e;
+    border-radius: 5px;
+    background-color: #1a2533;
+    color: #f0f0f0;
+    box-sizing: border-box;
+    font-size: 1em;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Efecto al seleccionar un campo */
+input:focus, select:focus, textarea:focus {
+    outline: none;
+    border-color: #3498db;
+    box-shadow: 0 0 10px #3498db;
+}
+
+/* Estilo general de los botones */
+button {
+    padding: 12px 20px;
+    border: none;
+    border-radius: 5px;
+    color: white;
+    cursor: pointer;
+    font-family: 'Orbitron', sans-serif;
+    font-size: 1em;
+    text-transform: uppercase;
+    transition: filter 0.2s ease;
+}
+
+button:hover {
+    filter: brightness(1.2);
+}
+
+/* Botón de Enviar (Tripulante) */
+button[type="submit"] {
+    background-color: #27ae60;
+}
+
+/* Botón de Limpiar (Impostor) */
+button[type="reset"] {
+    background-color: #c0392b;
+}
+
+/* Centrado de los botones del formulario */
+form p:last-of-type {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
